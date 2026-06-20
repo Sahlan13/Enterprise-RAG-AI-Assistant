@@ -26,20 +26,6 @@ export default function RootLayout({
   return (
     <ClerkProvider
       appearance={{
-        variables: {
-          colorBackground:              "#0a0a0a",
-          colorInputBackground:         "#141414",
-          colorInputText:               "#ffffff",
-          colorText:                    "#ffffff",
-          colorTextSecondary:           "#d4d4d8",
-          colorTextOnPrimaryBackground: "#000000",
-          colorPrimary:                 "#C6FF3B",
-          colorDanger:                  "#f87171",
-          colorNeutral:                 "#ffffff",
-          borderRadius:                 "0.75rem",
-          fontFamily:                   "Roboto, sans-serif",
-          fontSize:                     "15px",
-        },
         elements: {
           card:
             "!bg-[#0a0a0a] border border-white/[0.12] shadow-2xl shadow-black/80 backdrop-blur-xl",
